@@ -2,6 +2,13 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.5.0 – 25.12.2026
+
+- Einstellungen auf dem Startbild und im Spiel über das Zahnrad (PC: `P`): 30, 60 oder 120 Bilder pro Sekunde, FPS-Anzeige, Grafik Auto, Hoch, Mittel oder Sparsam, Länge eines Spieltags, Musik und Töne
+- Einbrüche behoben, wenn Infizierte in der Nähe sind oder die Taschenlampe an ist: Schatten von Möbeln und Wänden werden nur noch einmal berechnet statt in jedem Bild
+- Lampen, Stadt, Straße und Fernsehbild werden nur gerechnet, wenn man sie sieht
+- Grafik „Auto“ hält die gewählte Bildrate und merkt, wenn das Gerät selbst bremst, etwa im Stromsparmodus
+
 ## 0.4.0 – 25.12.2026
 
 - Die Zeit läuft fast viermal langsamer: Ein Spieltag dauert rund 12 Minuten, eine ganze Runde gut eine Stunde statt knapp 20 Minuten. Auf dem Startbild wählbar: 6, 12 oder 20 Minuten je Tag
