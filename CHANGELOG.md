@@ -2,6 +2,16 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.3.0 – 25.12.2026
+
+- Leichen aus dem Fenster werfen: mit der Leiche auf der Schulter vor ein Fenster stellen und „Hinauswerfen“ drücken. Geht an jedem Fenster in deiner Wohnung und bei den Nachbarn, auf allen drei Etagen, nur nicht an den kleinen Badfenstern und im Treppenhaus
+- Liegt die Leiche schon neben dem Fenster, steht die Aktion direkt in ihrem Menü. Was noch in den Taschen steckt, geht verloren, das Menü sagt es vorher
+- Dazu eine richtige Szene: Fensterflügel schwingen auf, der Körper rutscht über die Bank, fällt rund drei Sekunden und schlägt unten auf dem Gehweg oder auf einem Autodach auf. „Weiter“ kürzt ab
+- Die Leichen bleiben vor dem Haus liegen
+- Straße unter dem Haus neu: Fahrbahnen, Autos, Rettungswagen, Bäume, Sperren, brennende Wracks und Gestalten, die zum Aufschlag laufen
+- „Hinausschauen“ öffnet jetzt wirklich das Fenster
+- Neue Geräusche für Fenster, Sturz und Aufschlag
+
 ## 0.2.0 – 25.12.2026
 
 - Wohnungstür verbarrikadieren: Stuhl unter die Klinke klemmen, Kommode, Esstisch, Bücherregal oder Kleiderschrank davorschieben, bis zu sechs Bretter annageln. Alles steht sichtbar vor der Tür, hält unterschiedlich viel aus und lässt sich wieder wegräumen

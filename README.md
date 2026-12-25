@@ -1,6 +1,6 @@
 # Etage 14 – Zombie-Survival
 
-**Version 0.2.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
+**Version 0.3.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -15,6 +15,7 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 - Fernsehen vom Sofa oder Sessel mit drei Sendern: Zeichentrick, Lehrfilme, Nachrichten
 - Am dritten Tag fallen Wasser und Strom aus, deshalb früh vorsorgen
 - Wohnungstür verbarrikadieren: Stuhl unter die Klinke, Kommode, Regal oder Schrank davor, Bretter quer
+- Leichen wegtragen und an jedem Fenster hinauswerfen, bevor sie stinken
 - Leise arbeiten, mit Mara aus 152 tauschen
 - Vier Hintergründe zur Wahl: Polizei, Küche, Handwerk, Sanitätsdienst
 
