@@ -1,0 +1,66 @@
+# Etage 14 – Zombie-Survival
+
+**Version 0.1.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
+
+**Spielen:** https://dokangok-lab.github.io/Etage14/
+
+![Flur auf Etage 14 mit Infizierten](bild-1.jpg)
+
+Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. Stock, und die Tür ist alles, was zwischen dir und dem Flur liegt. Halte sieben Tage durch und hänge ein weißes Laken ins Fenster, dann holt dich der Hubschrauber.
+
+## Was drin ist
+
+- Drei Etagen mit eigener Wohnung, Nachbarwohnungen, Treppenhaus und Aufzug
+- Möbel, die etwas tun: kochen, waschen, schlafen, lesen, Vorräte verstauen, zu Brettern zerlegen
+- Fernsehen vom Sofa oder Sessel mit drei Sendern: Zeichentrick, Lehrfilme, Nachrichten
+- Am dritten Tag fallen Wasser und Strom aus, deshalb früh vorsorgen
+- Tür verrammeln, leise arbeiten, mit Mara aus 152 tauschen
+- Vier Hintergründe zur Wahl: Polizei, Küche, Handwerk, Sanitätsdienst
+
+![Fernsehen vom Sofa](bild-2.jpg)
+
+## Steuerung
+
+| | Handy | PC |
+|---|---|---|
+| Laufen | links ziehen | `W` `A` `S` `D`, rennen mit `Shift` |
+| Umsehen | rechts wischen | Maus |
+| Benutzen | Knopf rechts | `E` |
+| Schlagen, schießen | Knopf rechts | `Leertaste` |
+| Rucksack | Knopf unten | `Tab` |
+| Lampe | Knopf unten | `F` |
+| Musik an und aus | Startbild | `M` |
+
+## Auf GitHub Pages stellen
+
+1. Alle Dateien in den Hauptordner des Repositorys hochladen, ohne Unterordner.
+2. Settings → Pages → Branch `main`, Ordner `/ (root)` wählen und speichern.
+3. Nach ein bis zwei Minuten läuft das Spiel unter https://dokangok-lab.github.io/Etage14/.
+
+Auf dem iPhone: Seite in Safari öffnen, Teilen, „Zum Home-Bildschirm“. Danach startet das Spiel wie eine App und läuft auch ohne Netz.
+
+## Dateien
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Das ganze Spiel: Oberfläche, Welt, Logik |
+| `figuren.js` | Figuren und Hände, gepackt (1,2 MB) |
+| `ton.js` | Stimmen, Musik, Geräusche (7,3 MB) |
+| `schrift.css`, `schrift-lizenz.txt` | Schrift Barlow mit Lizenz |
+| `sw.js` | Speichert das Spiel zum Spielen ohne Netz |
+| `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`, `favicon.svg` | Symbole und Angaben für den Home-Bildschirm |
+| `bild-1.jpg`, `bild-2.jpg` | Bilder für diese Seite |
+
+Das Spiel lädt nichts von fremden Servern. Auf dem Gerät liegen nur die Spieldateien und die beiden Tonschalter.
+
+## Voraussetzungen
+
+Ein Browser mit WebGL 2 (Safari ab 15, aktuelles Chrome, Edge oder Firefox). Auf langsamen Geräten senkt das Spiel Auflösung und Schatten von selbst.
+
+## Quellen
+
+- **Stimmen:** KI-Sprachausgabe mit Supertonic 3 von Supertone (Modell unter OpenRAIL-M). Alle Texte und Personen sind erfunden.
+- **Musik:** für dieses Spiel geschrieben. Instrumente aus [tonejs-instruments](https://github.com/Makefully-Studios/tonejs-instruments) (N. Brosowsky u. a., [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), bearbeitet) und GeneralUser GS von S. Christian Collins.
+- **Geräusche:** [Kenney](https://kenney.nl), [OpenGameArt](https://opengameart.org), Freesound über FSD50K und SFX Kit by Wyzowl (alle CC0).
+- **Umgebung:** Paket [sounds-for-focus](https://www.npmjs.com/package/sounds-for-focus) (MIT), bearbeitet.
+- **Schrift:** Barlow und Barlow Condensed (SIL Open Font License 1.1).
