@@ -1,6 +1,6 @@
 # Etage 14 – Zombie-Survival
 
-**Version 0.5.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
+**Version 0.6.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -18,6 +18,7 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 - Leichen wegtragen und an jedem Fenster hinauswerfen, bevor sie stinken
 - Leise bleiben: Hören sie nichts, ziehen sie ab. Radio, Wecker und Fleisch locken sie in einen anderen Raum
 - Gegenstände frei hinstellen: Tisch, Theke, Fensterbrett, Bett oder Boden
+- Pistole aus der Hüfte oder über das Leuchtpunktvisier: Das Fadenkreuz zeigt, wie weit der Schuss streut
 - Mit Mara aus 152 tauschen
 - Einstellungen: 30, 60 oder 120 Bilder pro Sekunde, FPS-Anzeige, Grafikstufe, Länge eines Spieltags
 - Vier Hintergründe zur Wahl: Polizei, Küche, Handwerk, Sanitätsdienst
@@ -34,6 +35,7 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 | Umsehen | rechts wischen | Maus |
 | Benutzen | Knopf rechts | `E` |
 | Schlagen, schießen | Knopf rechts | `Leertaste` |
+| Mit der Pistole zielen | „Zielen“, noch einmal zum Senken | rechte Maustaste halten oder `C` |
 | Rucksack | Knopf unten | `Tab` |
 | Gegenstand hinstellen | im Rucksack wählen, dann zielen; drehen mit dem roten Knopf | `E` hinstellen, `R` oder Mausrad drehen, `Esc` abbrechen |
 | Lampe | Knopf unten | `F` |

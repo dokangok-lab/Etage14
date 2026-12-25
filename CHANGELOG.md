@@ -2,6 +2,15 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.6.0 – 25.12.2026
+
+- Benutzen geht nur noch bei dem, was wirklich unter dem Fadenkreuz liegt. Geprüft wird die sichtbare Form der Möbel und Gegenstände statt eines groben Bereichs darum
+- Handy im Hochformat: Mit dem Start dreht sich das Spiel von selbst quer, auch bei eingeschalteter Ausrichtungssperre. Steuerung, Menüs und Einstellungen drehen sich mit
+- Pistole wird tief gehalten, der Lauf zeigt dabei immer auf den Punkt, den du ansiehst
+- Fadenkreuz mit vier Linien: Sie gehen beim Laufen, Rennen, Drehen und nach jedem Schuss auseinander. Der Schuss landet irgendwo dazwischen
+- Neue Taste „Zielen“ (PC: rechte Maustaste halten oder `C`): Du ziehst die Pistole hoch und zielst mit dem roten Punkt im Visier fast ohne Streuung, bist dabei aber langsamer
+- Fadenkreuz wird grün, wenn du etwas benutzen kannst
+
 ## 0.5.0 – 25.12.2026
 
 - Einstellungen auf dem Startbild und im Spiel über das Zahnrad (PC: `P`): 30, 60 oder 120 Bilder pro Sekunde, FPS-Anzeige, Grafik Auto, Hoch, Mittel oder Sparsam, Länge eines Spieltags, Musik und Töne
