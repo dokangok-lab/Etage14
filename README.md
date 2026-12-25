@@ -1,6 +1,6 @@
 # Etage 14 – Zombie-Survival
 
-**Version 0.1.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
+**Version 0.2.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -14,8 +14,11 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 - Möbel, die etwas tun: kochen, waschen, schlafen, lesen, Vorräte verstauen, zu Brettern zerlegen
 - Fernsehen vom Sofa oder Sessel mit drei Sendern: Zeichentrick, Lehrfilme, Nachrichten
 - Am dritten Tag fallen Wasser und Strom aus, deshalb früh vorsorgen
-- Tür verrammeln, leise arbeiten, mit Mara aus 152 tauschen
+- Wohnungstür verbarrikadieren: Stuhl unter die Klinke, Kommode, Regal oder Schrank davor, Bretter quer
+- Leise arbeiten, mit Mara aus 152 tauschen
 - Vier Hintergründe zur Wahl: Polizei, Küche, Handwerk, Sanitätsdienst
+
+![Verbarrikadierte Wohnungstür](bild-3.jpg)
 
 ![Fernsehen vom Sofa](bild-2.jpg)
 
@@ -49,7 +52,7 @@ Auf dem iPhone: Seite in Safari öffnen, Teilen, „Zum Home-Bildschirm“. Dana
 | `schrift.css`, `schrift-lizenz.txt` | Schrift Barlow mit Lizenz |
 | `sw.js` | Speichert das Spiel zum Spielen ohne Netz |
 | `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`, `favicon.svg` | Symbole und Angaben für den Home-Bildschirm |
-| `bild-1.jpg`, `bild-2.jpg` | Bilder für diese Seite |
+| `bild-1.jpg` bis `bild-3.jpg` | Bilder für diese Seite |
 
 Das Spiel lädt nichts von fremden Servern. Auf dem Gerät liegen nur die Spieldateien und die beiden Tonschalter.
 

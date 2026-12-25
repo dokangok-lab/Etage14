@@ -2,6 +2,17 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.2.0 – 25.12.2026
+
+- Wohnungstür verbarrikadieren: Stuhl unter die Klinke klemmen, Kommode, Esstisch, Bücherregal oder Kleiderschrank davorschieben, bis zu sechs Bretter annageln. Alles steht sichtbar vor der Tür, hält unterschiedlich viel aus und lässt sich wieder wegräumen
+- Angreifer zerlegen die Barrikade Stück für Stück, Möbel kippen um, eine aufgebrochene Tür lässt sich zurückstellen und flicken
+- Aufzugkabine neu: Edelstahltafeln, Handlauf, Tastenfeld, Hinweistafel, Lichtdecke. Der Spalt am Türrahmen ist zu
+- Pistole richtig in beiden Händen, Schuss-Knopf mit Patronenzahl, Fadenkreuz mittig
+- Badewanne neu: echtes Becken, durchsichtiges Wasser, Armatur, Handbrause. Die Flasche schwebt nicht mehr
+- Weichere Schatten am Handy, helleres Chrom, keine bunten Ränder mehr am Bildrand
+- Der Hinweis oben passt sich dem Spielstand an und blendet sich aus
+- Neue Geräusche für Möbelrücken, Verkeilen und splitterndes Holz
+
 ## 0.1.0 – 25.12.2026
 
 Erste Fassung im Repository.

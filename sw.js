@@ -1,6 +1,6 @@
 /* Etage 14 – offline spielbar. Bei jedem Update VERSION erhöhen.
    Große Dateien tragen eine Prüfsumme im Namen: Ändert sie sich nicht, wird nichts neu geladen. */
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 const CACHE = 'etage14';
 const FEST = ["figuren.js?v=8fab4b4c", "ton.js?v=68c612ce", "schrift.css?v=58886cd0"];
 const FRISCH = ['./', 'manifest.webmanifest', 'favicon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
