@@ -2,6 +2,16 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.4.0 – 25.12.2026
+
+- Die Zeit läuft fast viermal langsamer: Ein Spieltag dauert rund 12 Minuten, eine ganze Runde gut eine Stunde statt knapp 20 Minuten. Auf dem Startbild wählbar: 6, 12 oder 20 Minuten je Tag
+- Infizierte denken mit. Hören sie nichts, geben sie nach einer Weile vergeblichen Klopfens auf und ziehen zum Treppenhaus ab. Lärm und ein laufender Fernseher halten sie an der Tür
+- Sie jagen dich nur noch, wenn sie dich sehen oder hören. Verlierst du sie, suchen sie dort, wo sie dich zuletzt bemerkt haben, streifen umher und gehen
+- Köder: Kofferradio, Wecker mit Vorlauf und Fleisch. Sie gehen dem Lärm oder Geruch in den anderen Raum nach und zertrümmern oder fressen, was sie finden. Ein kaputtes Radio lässt sich reparieren
+- Gegenstände selbst platzieren: Waffen, Messer, Kerzen, Essen, Bücher und mehr mit Vorschau auf Tisch, Theke, Fensterbrett, Bett, Stuhl oder Boden stellen, drehen und wieder nehmen. Verschwindet das Möbel darunter, fallen sie herunter
+- Der Spion zeigt, was sie gerade tun: klopfen, umherstreifen, einem Köder nachgehen oder abziehen
+- Neue Aufnahmen und Musik für Radio, Wecker und Zertrümmern
+
 ## 0.3.0 – 25.12.2026
 
 - Leichen aus dem Fenster werfen: mit der Leiche auf der Schulter vor ein Fenster stellen und „Hinauswerfen“ drücken. Geht an jedem Fenster in deiner Wohnung und bei den Nachbarn, auf allen drei Etagen, nur nicht an den kleinen Badfenstern und im Treppenhaus

@@ -1,6 +1,6 @@
 # Etage 14 – Zombie-Survival
 
-**Version 0.3.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
+**Version 0.4.0** · First-Person-Survival im Hochhaus, direkt im Browser. Für Handy und PC, auf Deutsch, nur Querformat.
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -16,7 +16,10 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 - Am dritten Tag fallen Wasser und Strom aus, deshalb früh vorsorgen
 - Wohnungstür verbarrikadieren: Stuhl unter die Klinke, Kommode, Regal oder Schrank davor, Bretter quer
 - Leichen wegtragen und an jedem Fenster hinauswerfen, bevor sie stinken
-- Leise arbeiten, mit Mara aus 152 tauschen
+- Leise bleiben: Hören sie nichts, ziehen sie ab. Radio, Wecker und Fleisch locken sie in einen anderen Raum
+- Gegenstände frei hinstellen: Tisch, Theke, Fensterbrett, Bett oder Boden
+- Mit Mara aus 152 tauschen
+- Spieltempo wählbar: 6, 12 oder 20 Minuten je Tag
 - Vier Hintergründe zur Wahl: Polizei, Küche, Handwerk, Sanitätsdienst
 
 ![Verbarrikadierte Wohnungstür](bild-3.jpg)
@@ -32,6 +35,7 @@ Draußen heulen seit Stunden Sirenen. Du bist allein in deiner Wohnung im 14. St
 | Benutzen | Knopf rechts | `E` |
 | Schlagen, schießen | Knopf rechts | `Leertaste` |
 | Rucksack | Knopf unten | `Tab` |
+| Gegenstand hinstellen | im Rucksack wählen, dann zielen; drehen mit dem roten Knopf | `E` hinstellen, `R` oder Mausrad drehen, `Esc` abbrechen |
 | Lampe | Knopf unten | `F` |
 | Musik an und aus | Startbild | `M` |
 
