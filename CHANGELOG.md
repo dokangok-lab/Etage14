@@ -2,6 +2,11 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.7.1 – 26.12.2026
+
+- Knopf „Hauptmenü“ sitzt in den Einstellungen jetzt oben und ist immer sichtbar. Bei einer laufenden Runde wird erst nachgefragt, dein Rekord bleibt erhalten
+- Einstellungen auf schmalen Handys nicht mehr abgeschnitten
+
 ## 0.7.0 – 26.12.2026
 
 **Aus Etage 14 wird New World Rulez.** Etage 14 ist jetzt eines von drei Spielen im neuen Hauptmenü.

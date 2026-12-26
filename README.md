@@ -1,6 +1,6 @@
 # New World Rulez – Zombie-Survival
 
-**Version 0.7.0** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
+**Version 0.7.1** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
