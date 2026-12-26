@@ -2,6 +2,12 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.9.1 – 26.12.2026
+
+- Pistole wird sauber beidhändig gehalten: Daumenwurzel sitzt hinter dem Griff, die linke Hand umschließt die rechte, beide Daumen liegen vorn, die Unterarme kommen eng von unten.
+- Maschinenpistole, Pumpgun, Sturmgewehr und Jagdgewehr: Griffhand sitzt hinter dem Griff, Stützhand liegt gerade unter dem Vorderschaft, keine geknickten Handgelenke mehr.
+- Haltung passt auch auf fast quadratischen Bildschirmen (Klapp-Handys).
+
 ## 0.9.0 – 26.12.2026
 
 **Bauen: Waffenwand, Barrikaden, Feuer und eigener Strom.**
