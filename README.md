@@ -1,6 +1,6 @@
 # New World Rulez – Zombie-Survival
 
-**Version 0.8.0** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
+**Version 0.8.1** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -21,12 +21,14 @@
 - Pumpflinte mit Seitenhalter: sechs Patronen, die du herausnimmst und ins Rohr oder bei leerer Waffe direkt in die Kammer lädst. Den Halter füllst du aus der Tasche wieder auf
 - Rotpunktvisier mit Rohr, holografisches Visier, offenes Reflexvisier, Lochkimme und Zielfernrohr. Der Leuchtpunkt sitzt wie beim echten Visier im Glas
 - Schüsse und Mechanik sind echte Aufnahmen vom Schießstand
+- Maschinenpistole und Sturmgewehr haben einen Feuerwahlhebel: Einzelfeuer oder Automatik
 - Eine Patrone bleibt im Lauf, angebrochene Magazine behältst du am Gürtel
 - Das Fadenkreuz zeigt, wie weit der Schuss streut. Über das Visier triffst du genau, bist aber langsamer
 - Gilt in allen drei Spielen. In Etage 14 liegen Pumpflinte und Jagdgewehr bei den Nachbarn
 
 ## Überleben
 
+- Du startest ohne Waffe. Nur wer Polizei wählt, hat eine Dienstpistole im Safe. Alle anderen finden Waffen bei den Nachbarn oder unten im U-Bahnhof
 - Deine Wohnungstür hält nur mit Barrikade die Nacht durch. Kugeln gehen durchs Holz, der Spion zeigt dir, wer davorsteht
 - Nachbarwohnungen, Praxis und Baustelle auf drei Etagen, durchs Treppenhaus geht es hinunter zum U-Bahnhof Nordring
 - Im Bahnhof: vier Rollgitter, die du öffnen, vernageln und flicken kannst. Durch die Stäbe lässt sich schießen
@@ -57,6 +59,7 @@
 | Schießen, schlagen | Knopf rechts, halten für Dauerfeuer | Klick oder `Leertaste` |
 | Zielen | „Zielen“, noch einmal zum Senken | rechte Maustaste halten oder `C` |
 | Nachladen | Knopf zeigt den nächsten Handgriff | `R` |
+| Einzelfeuer oder Automatik | Knopf neben „Zielen“ | `V` |
 | Waffe wechseln | Knopf neben dem Zahnrad | `X` oder Mausrad |
 | Verband | Knopf unten, wenn du verletzt bist | `3` |
 | Rucksack | Knopf unten | `Tab` |

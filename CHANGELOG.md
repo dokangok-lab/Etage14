@@ -2,6 +2,12 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.8.1 – 26.12.2026
+
+- Dauerfeuer trifft jetzt, wohin du zielst. Vorher wanderte das Bild bis zu 6,6 Grad hoch, während die Kugeln in die alte Richtung flogen. Jetzt stößt die Waffe nach hinten, steigt höchstens ein knappes Grad und kehrt danach zum Ziel zurück
+- Feuerwahlhebel an Maschinenpistole und Sturmgewehr: Einzelfeuer oder Automatik, mit sichtbarem Hebel und echtem Klick
+- Überleben beginnt ohne Waffe. Polizei hat die Dienstpistole im Safe, alle anderen finden Waffen bei den Nachbarn oder im U-Bahnhof. Rucksack und Taschenlampe liegen in den Schränken
+
 ## 0.8.0 – 26.12.2026
 
 **Waffen wie echt, und Überleben beginnt in deiner Wohnung.**
