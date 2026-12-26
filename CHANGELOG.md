@@ -2,6 +2,22 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.9.0 – 26.12.2026
+
+**Bauen: Waffenwand, Barrikaden, Feuer und eigener Strom.**
+
+- Neues Bausystem in Überleben und Etage 14: 16 Baupläne in vier Gruppen, mit Vorschau an Wand oder Boden, drehbar, umstellbar und wieder abbaubar. Beim Bauen wächst das Teil vor deinen Augen
+- Material aus zerlegten Möbeln und jetzt auch aus Sofas, Sesseln, Fernsehern, Kühlschränken, Spinden, Automaten und Koffern
+- Waffenwand mit acht Plätzen. Die Waffen hängen sichtbar und bleiben geladen
+- Holz- und Stahlbarrikaden zum Hinstellen. Infizierte suchen einen Weg darum herum, sonst schlagen sie sie ein. Dazu Sperrbalken und Stahlblech für die Wohnungstür, Nagelbrett und Dosenalarm
+- Taschenlampe braucht Batterien, Wandlampen bekommen neue. Sie stecken in Fernbedienungen, Rauchmeldern und Schränken
+- Neue Karte Tiefgarage: zehn Autos, Haube auf und Batterie ausbauen, Benzin abzapfen, Kofferraum aufhebeln, ausschlachten. Es gibt eine Werkstatt, und über die Rampe kommen Infizierte
+- Batteriebank für vier Autobatterien: Licht, Kühlschrank, Fernseher und Herd in der Wohnung ohne Netz, jeder Kreis einzeln schaltbar. Im Hausflur bleibt es dunkel
+- Fahrradgenerator zum Nachladen. Das Fahrrad steht im Flur
+- Feuertonne mit Brettern, Comics oder Benzin, zum Kochen ohne Strom. Neu: Konserven warm machen und Frisches braten, auch ohne Kochbuch
+- Kerzen brennen sichtbar herunter. Aus Stummeln und Wachsresten werden am Herd oder Feuer wieder Kerzen
+- Neue echte Aufnahmen: Lagerfeuer, scheppernde Dosen, Fahrradkette, Funken an der Batterie
+
 ## 0.8.1 – 26.12.2026
 
 - Dauerfeuer trifft jetzt, wohin du zielst. Vorher wanderte das Bild bis zu 6,6 Grad hoch, während die Kugeln in die alte Richtung flogen. Jetzt stößt die Waffe nach hinten, steigt höchstens ein knappes Grad und kehrt danach zum Ziel zurück

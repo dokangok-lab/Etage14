@@ -1,6 +1,6 @@
 # New World Rulez – Zombie-Survival
 
-**Version 0.8.1** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
+**Version 0.9.0** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **Überleben** | Du startest in deiner Wohnung auf Etage 14 und hältst durch, so lange du kannst. Tagsüber plünderst du das Haus und den U-Bahnhof darunter, ab 20 Uhr kommen sie die Treppe herauf. Jede Nacht werden es mehr. Dein Rekord bleibt gespeichert. |
+| **Überleben** | Du startest in deiner Wohnung auf Etage 14 und hältst durch, so lange du kannst. Tagsüber plünderst du das Haus, die Tiefgarage und den U-Bahnhof darunter, ab 20 Uhr kommen sie die Treppe herauf. Jede Nacht werden es mehr. Dein Rekord bleibt gespeichert. |
 | **Etage 14** | Deine Wohnung im Hochhaus. Halte sieben Tage durch und hänge ein weißes Laken ins Fenster, dann holt dich der Hubschrauber. |
 | **Schießstand** | Alle Waffen, Stahlscheiben von 6 bis 23 Meter, unbegrenzt Munition. |
 
@@ -26,11 +26,28 @@
 - Das Fadenkreuz zeigt, wie weit der Schuss streut. Über das Visier triffst du genau, bist aber langsamer
 - Gilt in allen drei Spielen. In Etage 14 liegen Pumpflinte und Jagdgewehr bei den Nachbarn
 
+## Bauen
+
+![Waffenwand, Vorratskiste und Feuertonne im Wohnzimmer](bild-4.jpg)
+
+Gilt in Überleben und in Etage 14. Knopf „Bauen“ unten oder Taste `G`: Bauplan wählen, Platz an Wand oder Boden aussuchen, drehen, bauen.
+
+- **Material:** Bretter, Metallteile, Stoff, Elektronik, Wachs und Batterien. Kommt aus zerlegten Möbeln, Geräten, Spinden, Automaten und Autos und belegt keinen Platz im Rucksack
+- **Waffenwand:** acht Plätze, die Waffen hängen sichtbar und bleiben geladen. Dazu Vorratskiste und Werkbank
+- **Barrikaden:** Holz oder Stahl zum Hinstellen, du schießt darüber hinweg. Sie müssen sie erst einschlagen. Für die Wohnungstür gibt es Sperrbalken und Stahlblech, für den Boden Nagelbrett und Dosenalarm
+- **Batterien:** Taschenlampe und Wandlampen verbrauchen Batterien. Neue stecken in Fernbedienungen und Rauchmeldern
+- **Strom:** Autobatterien aus der Tiefgarage kommen in die Batteriebank. Sie versorgt Licht, Kühlschrank, Fernseher und Herd deiner Wohnung, wenn das Netz weg ist, und lädt über Aggregat oder Fahrradgenerator
+- **Feuer und Kochen:** Die Feuertonne brennt mit Brettern, Comics oder Benzin. Darüber kochst du ohne Strom
+- **Kerzen:** Heruntergebrannte Kerzen lassen Stummel und Wachs zurück. Am Herd oder Feuer gießt du daraus neue, beim Kochen nebenbei von selbst
+
+![Infizierte an einer Holzbarrikade im Flur](bild-5.jpg)
+
 ## Überleben
 
 - Du startest ohne Waffe. Nur wer Polizei wählt, hat eine Dienstpistole im Safe. Alle anderen finden Waffen bei den Nachbarn oder unten im U-Bahnhof
 - Deine Wohnungstür hält nur mit Barrikade die Nacht durch. Kugeln gehen durchs Holz, der Spion zeigt dir, wer davorsteht
 - Nachbarwohnungen, Praxis und Baustelle auf drei Etagen, durchs Treppenhaus geht es hinunter zum U-Bahnhof Nordring
+- Tiefgarage: zehn Autos mit Batterien, Benzin und Kofferräumen, dazu die Werkstatt des Hausmeisters. Nachts kommen sie die Rampe herunter
 - Im Bahnhof: vier Rollgitter, die du öffnen, vernageln und flicken kannst. Durch die Stäbe lässt sich schießen
 - Halle, Kiosk, Bäckerei, Sicherheitsdienst, Technikraum, Lager, Personalraum, WC, Bahnsteig und ein abgestellter Zug zum Durchsuchen
 - Nach jeder Nacht fällt ein Abwurf, je nachdem, wo du bist: auf Etage 15 oder vor eines der Treppengitter. Darin Patronen, Essen, Benzin und einmal ein Jagdgewehr
@@ -43,9 +60,12 @@
 - Möbel, die etwas tun: kochen, waschen, schlafen, lesen, fernsehen, Vorräte verstauen, zu Brettern zerlegen
 - Am dritten Tag fallen Wasser und Strom aus, deshalb früh vorsorgen
 - Wohnungstür verbarrikadieren, Leichen aus dem Fenster werfen, mit Mara aus 152 tauschen
+- Zur Tiefgarage geht es mit dem Aufzug, solange Strom da ist, oder ab Etage 13, wenn du die Treppe freiräumst
 - Leise bleiben: Hören sie nichts, ziehen sie ab. Radio, Wecker und Fleisch locken sie in einen anderen Raum
 
 ![Sturmgewehr mit Rotpunktvisier im Flur auf Etage 14](bild-2.jpg)
+
+![Offene Motorhaube in der Tiefgarage](bild-6.jpg)
 
 ![Schießstand mit holografischem Visier](bild-3.jpg)
 
@@ -64,6 +84,7 @@
 | Verband | Knopf unten, wenn du verletzt bist | `3` |
 | Rucksack | Knopf unten | `Tab` |
 | Gegenstand hinstellen | im Rucksack wählen, dann zielen; drehen mit dem roten Knopf | `E` hinstellen, `R` oder Mausrad drehen, `Esc` abbrechen |
+| Bauen | Knopf unten; Platz aussuchen, drehen mit dem roten Knopf | `G`; `E` bauen, `R` oder Mausrad drehen, `Esc` abbrechen |
 | Lampe | Knopf unten | `F` |
 | Einstellungen, Hauptmenü | Zahnrad rechts | `P` |
 | Musik an und aus | Einstellungen | `M` |
@@ -86,7 +107,7 @@ Auf dem iPhone: Seite in Safari öffnen, Teilen, „Zum Home-Bildschirm“. Dana
 | `schrift.css`, `schrift-lizenz.txt` | Schrift Barlow mit Lizenz |
 | `sw.js` | Speichert das Spiel zum Spielen ohne Netz |
 | `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`, `favicon.svg` | Symbole und Angaben für den Home-Bildschirm |
-| `bild-1.jpg` bis `bild-3.jpg` | Bilder für diese Seite |
+| `bild-1.jpg` bis `bild-6.jpg` | Bilder für diese Seite |
 
 Das Spiel lädt nichts von fremden Servern. Auf dem Gerät liegen nur die Spieldateien, deine Einstellungen und dein Rekord.
 
