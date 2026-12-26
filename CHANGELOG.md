@@ -2,6 +2,19 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.8.0 – 26.12.2026
+
+**Waffen wie echt, und Überleben beginnt in deiner Wohnung.**
+
+- Alle Schüsse, Magazine, Verschlüsse und Patronen klingen nach echten Aufnahmen vom Schießstand (The Free Firearm Sound Library, CC0), für jede Waffe eigene
+- Haltung neu: Die linke Hand greift Gewehre von unten am Handschutz und die Pumpflinte am Vorderschaft, der beim Repetieren mitläuft. Pistole im beidhändigen Griff, Finger am Abzug erst beim Zielen, Unterarme folgen dem Ellbogen
+- Neue Visiere: Rotpunktvisier mit Rohr am Sturmgewehr, holografisches Visier mit Ring an der Maschinenpistole, offenes Reflexvisier auf der Pistole, Zielfernrohr mit Balken und Teilstrichen. Glas mit Tönung und Spiegelung, der Leuchtpunkt liegt im Fenster auch bei schrägem Blick richtig
+- Pumpflinte mit Seitenhalter für sechs Patronen: herausnehmen, ins Rohr schieben, Halter wieder auffüllen. Ist die Waffe leer, kommt die erste Patrone direkt in die offene Kammer
+- Verschluss oder Schlitten bleiben nach dem letzten Schuss offen und werden nach dem Magazinwechsel gelöst. Beim Jagdgewehr öffnest du die Kammer und drückst die Patronen von oben hinein
+- Überleben startet in der Wohnung auf Etage 14. Nachts kommen sie durchs Treppenhaus, tagsüber plünderst du Haus und U-Bahnhof, der über die Treppe oder den Aufzug erreichbar ist
+- Kugeln gehen durch Wohnungstüren aus Holz und schwächen sie
+- Abzugsbügel, Schienen, Griffe und Farben der Waffen überarbeitet
+
 ## 0.7.1 – 26.12.2026
 
 - Knopf „Hauptmenü“ sitzt in den Einstellungen jetzt oben und ist immer sichtbar. Bei einer laufenden Runde wird erst nachgefragt, dein Rekord bleibt erhalten

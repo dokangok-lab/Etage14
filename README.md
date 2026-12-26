@@ -1,33 +1,38 @@
 # New World Rulez – Zombie-Survival
 
-**Version 0.7.1** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
+**Version 0.8.0** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
-![U-Bahnhof Nordring bei Nacht](bild-1.jpg)
+![Pumpflinte an der Wohnungstür, nachts im Hochhaus](bild-1.jpg)
 
 ## Drei Spiele in einem
 
 | | |
 |---|---|
-| **Überleben** | Du hältst den U-Bahnhof Nordring, so lange du kannst. Tagsüber plündern, Gitter flicken und Magazine füllen, ab 20 Uhr kommen sie über zwei Treppen und zwei Tunnel. Jede Nacht werden es mehr. Dein Rekord bleibt gespeichert. |
+| **Überleben** | Du startest in deiner Wohnung auf Etage 14 und hältst durch, so lange du kannst. Tagsüber plünderst du das Haus und den U-Bahnhof darunter, ab 20 Uhr kommen sie die Treppe herauf. Jede Nacht werden es mehr. Dein Rekord bleibt gespeichert. |
 | **Etage 14** | Deine Wohnung im Hochhaus. Halte sieben Tage durch und hänge ein weißes Laken ins Fenster, dann holt dich der Hubschrauber. |
 | **Schießstand** | Alle Waffen, Stahlscheiben von 6 bis 23 Meter, unbegrenzt Munition. |
 
 ## Waffen
 
 - Dienstpistole, Maschinenpistole Wespe, Pumpflinte Keiler, Sturmgewehr Falk und Jagdgewehr Luchs mit Zielfernrohr. Alle Namen sind erfunden
-- Nachladen von Hand: Magazin raus, Magazin rein, durchladen. Leere Magazine füllst du Patrone für Patrone. Wer es einfacher mag, stellt in den Einstellungen auf automatisch
+- Nachladen von Hand: Magazin raus, Magazin rein, Verschluss lösen oder durchladen. Leere Magazine füllst du Patrone für Patrone. Wer es einfacher mag, stellt in den Einstellungen auf automatisch
+- Pumpflinte mit Seitenhalter: sechs Patronen, die du herausnimmst und ins Rohr oder bei leerer Waffe direkt in die Kammer lädst. Den Halter füllst du aus der Tasche wieder auf
+- Rotpunktvisier mit Rohr, holografisches Visier, offenes Reflexvisier, Lochkimme und Zielfernrohr. Der Leuchtpunkt sitzt wie beim echten Visier im Glas
+- Schüsse und Mechanik sind echte Aufnahmen vom Schießstand
 - Eine Patrone bleibt im Lauf, angebrochene Magazine behältst du am Gürtel
 - Das Fadenkreuz zeigt, wie weit der Schuss streut. Über das Visier triffst du genau, bist aber langsamer
 - Gilt in allen drei Spielen. In Etage 14 liegen Pumpflinte und Jagdgewehr bei den Nachbarn
 
-## Überleben im Bahnhof
+## Überleben
 
-- Vier Rollgitter, die du öffnen, vernageln und flicken kannst. Durch die Stäbe lässt sich schießen
+- Deine Wohnungstür hält nur mit Barrikade die Nacht durch. Kugeln gehen durchs Holz, der Spion zeigt dir, wer davorsteht
+- Nachbarwohnungen, Praxis und Baustelle auf drei Etagen, durchs Treppenhaus geht es hinunter zum U-Bahnhof Nordring
+- Im Bahnhof: vier Rollgitter, die du öffnen, vernageln und flicken kannst. Durch die Stäbe lässt sich schießen
 - Halle, Kiosk, Bäckerei, Sicherheitsdienst, Technikraum, Lager, Personalraum, WC, Bahnsteig und ein abgestellter Zug zum Durchsuchen
-- Morgens fällt ein Abwurf vor eines der Treppengitter: Patronen, Essen, Benzin und ab und zu eine Waffe
-- Das Notstromaggregat braucht Benzin. Ohne Strom kein Licht und kein Wasser
+- Nach jeder Nacht fällt ein Abwurf, je nachdem, wo du bist: auf Etage 15 oder vor eines der Treppengitter. Darin Patronen, Essen, Benzin und einmal ein Jagdgewehr
+- Am dritten Abend fällt das Stromnetz aus. Dann versorgt das Notstromaggregat im Bahnhof auch deine Wohnung mit Licht und Wasser, solange es Benzin hat
 - Bisse können bluten, dann hilft nur ein Verband
 
 ## Etage 14
@@ -38,9 +43,9 @@
 - Wohnungstür verbarrikadieren, Leichen aus dem Fenster werfen, mit Mara aus 152 tauschen
 - Leise bleiben: Hören sie nichts, ziehen sie ab. Radio, Wecker und Fleisch locken sie in einen anderen Raum
 
-![Flur auf Etage 14](bild-2.jpg)
+![Sturmgewehr mit Rotpunktvisier im Flur auf Etage 14](bild-2.jpg)
 
-![Schießstand](bild-3.jpg)
+![Schießstand mit holografischem Visier](bild-3.jpg)
 
 ## Steuerung
 
