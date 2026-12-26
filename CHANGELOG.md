@@ -2,6 +2,19 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.10.0 – 26.12.2026
+
+**Anbauteile und Waffenzustand.**
+
+- Überleben startet für alle Berufe ohne Waffe. Der Safe der Polizei enthält nur noch Magazin, Patronen und Waffenpflege
+- Rotpunkt, Reflexvisier, Zielfernrohr, Schalldämpfer, Vordergriff und Griffgummi sind Fundstücke, jedes Mal an anderen Orten. Montieren und abnehmen im Rucksack, zu sehen an der Waffe in der Hand, auf dem Tisch und an der Waffenwand
+- Selten ist an einer Fundwaffe schon etwas montiert
+- Ohne Visier zielst du über Kimme und Korn. Maschinenpistole, Sturmgewehr und Jagdgewehr haben dafür eigene Visierungen
+- Schalldämpfer: ein Drittel des Lärms, kein Mündungsfeuer, eigener Klang. Vordergriff: weniger Rückstoß und eigene Handhaltung. Griffgummi: schneller gezogen
+- Jede Waffe hat Zustand und Schmutz. Je schlechter, desto mehr streut sie, desto schwerer lädt sie durch und desto öfter klemmt sie
+- Störungen: Fehlzündung, verklemmte Hülse, zwei Patronen auf einmal. Man sieht sie an der Waffe und löst sie von Hand, mit dem Knopf „Hemmung lösen“ oder R
+- Reinigen mit Waffenpflege oder notdürftig mit Stoff, überholen an der Werkbank
+
 ## 0.9.1 – 26.12.2026
 
 - Pistole wird sauber beidhändig gehalten: Daumenwurzel sitzt hinter dem Griff, die linke Hand umschließt die rechte, beide Daumen liegen vorn, die Unterarme kommen eng von unten.

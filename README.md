@@ -1,6 +1,6 @@
 # New World Rulez – Zombie-Survival
 
-**Version 0.9.1** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
+**Version 0.10.0** · Zombie-Survival aus der Ich-Perspektive, direkt im Browser. Für Handy und PC, auf Deutsch, im Querformat (am Handy dreht sich das Spiel selbst).
 
 **Spielen:** https://dokangok-lab.github.io/Etage14/
 
@@ -12,14 +12,16 @@
 |---|---|
 | **Überleben** | Du startest in deiner Wohnung auf Etage 14 und hältst durch, so lange du kannst. Tagsüber plünderst du das Haus, die Tiefgarage und den U-Bahnhof darunter, ab 20 Uhr kommen sie die Treppe herauf. Jede Nacht werden es mehr. Dein Rekord bleibt gespeichert. |
 | **Etage 14** | Deine Wohnung im Hochhaus. Halte sieben Tage durch und hänge ein weißes Laken ins Fenster, dann holt dich der Hubschrauber. |
-| **Schießstand** | Alle Waffen, Stahlscheiben von 6 bis 23 Meter, unbegrenzt Munition. |
+| **Schießstand** | Alle Waffen und Anbauteile, Stahlscheiben von 6 bis 23 Meter, unbegrenzt Munition. |
 
 ## Waffen
 
-- Dienstpistole, Maschinenpistole Wespe, Pumpflinte Keiler, Sturmgewehr Falk und Jagdgewehr Luchs mit Zielfernrohr. Alle Namen sind erfunden
+- Dienstpistole, Maschinenpistole Wespe, Pumpflinte Keiler, Sturmgewehr Falk und Jagdgewehr Luchs. Alle Namen sind erfunden
+- **Anbauteile:** Rotpunkt, Reflexvisier, Zielfernrohr, Schalldämpfer, Vordergriff und Griffgummi musst du finden und im Rucksack montieren. Selten ist an einer Fundwaffe schon etwas dran. Ohne Visier zielst du über Kimme und Korn
+- **Zustand:** Jeder Schuss verschmutzt und verschleißt die Waffe. Dann streut sie mehr, lädt schwerer durch und klemmt: Fehlzündung, verklemmte Hülse oder zwei Patronen auf einmal. Du löst die Hemmung von Hand, reinigst mit Waffenpflege oder Stoff und überholst an der Werkbank
 - Nachladen von Hand: Magazin raus, Magazin rein, Verschluss lösen oder durchladen. Leere Magazine füllst du Patrone für Patrone. Wer es einfacher mag, stellt in den Einstellungen auf automatisch
 - Pumpflinte mit Seitenhalter: sechs Patronen, die du herausnimmst und ins Rohr oder bei leerer Waffe direkt in die Kammer lädst. Den Halter füllst du aus der Tasche wieder auf
-- Rotpunktvisier mit Rohr, holografisches Visier, offenes Reflexvisier, Lochkimme und Zielfernrohr. Der Leuchtpunkt sitzt wie beim echten Visier im Glas
+- Der Leuchtpunkt der Visiere sitzt wie beim echten Visier im Glas
 - Schüsse und Mechanik sind echte Aufnahmen vom Schießstand
 - Maschinenpistole und Sturmgewehr haben einen Feuerwahlhebel: Einzelfeuer oder Automatik
 - Eine Patrone bleibt im Lauf, angebrochene Magazine behältst du am Gürtel
@@ -44,7 +46,7 @@ Gilt in Überleben und in Etage 14. Knopf „Bauen“ unten oder Taste `G`: Baup
 
 ## Überleben
 
-- Du startest ohne Waffe. Nur wer Polizei wählt, hat eine Dienstpistole im Safe. Alle anderen finden Waffen bei den Nachbarn oder unten im U-Bahnhof
+- Du startest ohne Waffe, egal welchen Beruf du wählst. Waffen findest du bei den Nachbarn oder unten im U-Bahnhof, Anbauteile und Waffenpflege liegen jedes Mal woanders
 - Deine Wohnungstür hält nur mit Barrikade die Nacht durch. Kugeln gehen durchs Holz, der Spion zeigt dir, wer davorsteht
 - Nachbarwohnungen, Praxis und Baustelle auf drei Etagen, durchs Treppenhaus geht es hinunter zum U-Bahnhof Nordring
 - Tiefgarage: zehn Autos mit Batterien, Benzin und Kofferräumen, dazu die Werkstatt des Hausmeisters. Nachts kommen sie die Rampe herunter
@@ -63,11 +65,11 @@ Gilt in Überleben und in Etage 14. Knopf „Bauen“ unten oder Taste `G`: Baup
 - Zur Tiefgarage geht es mit dem Aufzug, solange Strom da ist, oder ab Etage 13, wenn du die Treppe freiräumst
 - Leise bleiben: Hören sie nichts, ziehen sie ab. Radio, Wecker und Fleisch locken sie in einen anderen Raum
 
-![Sturmgewehr mit Rotpunktvisier im Flur auf Etage 14](bild-2.jpg)
+![Sturmgewehr mit Reflexvisier, Schalldämpfer und Vordergriff im Flur auf Etage 14](bild-2.jpg)
 
 ![Offene Motorhaube in der Tiefgarage](bild-6.jpg)
 
-![Schießstand mit holografischem Visier](bild-3.jpg)
+![Schießstand mit Rotpunktvisier](bild-3.jpg)
 
 ## Steuerung
 
