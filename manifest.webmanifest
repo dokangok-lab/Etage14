@@ -1,7 +1,7 @@
 {
-  "name": "Etage 14 – Zombie-Survival",
-  "short_name": "Etage 14",
-  "description": "Überlebe sieben Tage im 14. Stock: First-Person-Survival im Hochhaus, direkt im Browser.",
+  "name": "New World Rulez – Zombie-Survival",
+  "short_name": "New World Rulez",
+  "description": "Zombie-Survival aus der Ich-Perspektive: U-Bahnhof endlos halten, Etage 14 überstehen, Waffen von Hand nachladen. Direkt im Browser.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

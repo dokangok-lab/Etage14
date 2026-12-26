@@ -2,6 +2,19 @@
 
 Große Updates erhöhen die mittlere Zahl, kleine die letzte.
 
+## 0.7.0 – 26.12.2026
+
+**Aus Etage 14 wird New World Rulez.** Etage 14 ist jetzt eines von drei Spielen im neuen Hauptmenü.
+
+- Neues Spiel „Überleben“: U-Bahnhof Nordring, endlos. Tagsüber plündern und reparieren, nachts Horden aus vier Richtungen, morgens ein Abwurf, Rekord wird gespeichert
+- Neues Spiel „Schießstand“ mit Stahlscheiben, Trefferquote und unbegrenzt Munition
+- Vier neue Waffen: Maschinenpistole, Pumpflinte, Sturmgewehr und Jagdgewehr mit Zielfernrohr, alle mit Rückstoß, Hülsenauswurf und eigenen Klängen
+- Nachladen von Hand mit sichtbaren Griffen: Magazin raus, Magazin rein, durchladen, Magazine füllen. In den Einstellungen auf automatisch stellbar
+- Dauerfeuer durch Halten, Knopf zum Waffenwechsel, Zielfernrohr mit Fadenkreuz
+- Neu in Etage 14: Pumpflinte und Jagdgewehr bei den Nachbarn, Magazine und passende Patronen, Bisse können bluten
+- Schneller Knopf für den Verband, Knopf „Zum Hauptmenü“ in den Einstellungen
+- Neues Symbol für den Home-Bildschirm
+
 ## 0.6.0 – 25.12.2026
 
 - Benutzen geht nur noch bei dem, was wirklich unter dem Fadenkreuz liegt. Geprüft wird die sichtbare Form der Möbel und Gegenstände statt eines groben Bereichs darum
